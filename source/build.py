@@ -136,7 +136,7 @@ def page():
 </div>
 <main id="top">
 <section class="hero">
-  <div class="beam" aria-hidden="true" data-live></div>
+  <div class="beam" aria-hidden="true" data-live></div><div class="rays" aria-hidden="true"></div><canvas class="dust" aria-hidden="true" data-live></canvas>
   <div class="hero-in">
     <div class="hero-txt">
       <p class="opener" data-in style="--d:120ms">{T('بعد التحية والسلام..', 'Greetings, and peace be upon you..')}</p>

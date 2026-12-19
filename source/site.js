@@ -7,6 +7,14 @@ try{const pref=localStorage.getItem('lang'), isEn=d.documentElement.lang==='en';
 /* hero shutters open after load */
 const hw=d.querySelector('.hwin'); requestAnimationFrame(()=>setTimeout(()=>hw&&hw.classList.add('opened'),RM?0:200));
 
+/* dust motes drifting in the light */
+const dc=d.querySelector('.dust');
+if(dc&&!RM){const ctx=dc.getContext('2d'),dpr=Math.min(2,devicePixelRatio||1);let W,H,P=[];
+  const size=()=>{W=dc.clientWidth;H=dc.clientHeight;dc.width=W*dpr;dc.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);P=Array.from({length:Math.round(W*H/16000)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.4,vx:(Math.random()-.5)*.12,vy:-Math.random()*.12-.02,a:Math.random()*.5+.2,p:Math.random()*6.28}));};
+  size();addEventListener('resize',size);
+  const loop=t=>{if(!dc.classList.contains('paused')){ctx.clearRect(0,0,W,H);for(const q of P){q.x+=q.vx+Math.sin(t/2400+q.p)*.06;q.y+=q.vy;if(q.y<-4){q.y=H+4;q.x=Math.random()*W;}if(q.x<-4)q.x=W+4;if(q.x>W+4)q.x=-4;
+      ctx.globalAlpha=q.a*(.6+.4*Math.sin(t/900+q.p));ctx.fillStyle='#fff2d6';ctx.beginPath();ctx.arc(q.x,q.y,q.r,0,6.283);ctx.fill();}}requestAnimationFrame(loop);};requestAnimationFrame(loop);}
+
 /* nav highlight */
 const links=[...d.querySelectorAll('.mast-nav a')];
 const secs=links.map(a=>d.querySelector(a.getAttribute('href'))).filter(Boolean);
