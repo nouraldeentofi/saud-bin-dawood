@@ -16,8 +16,47 @@ LANG = 'ar'
 def T(ar, en):
     return ar if LANG == 'ar' else en
 
-NAV = [('letter', ('رسالة', 'Letter')), ('windows', ('المسيرة', 'Career')), ('newsletter', ('نافذة الرؤية', 'The newsletter')),
-       ('plaques', ('الشهادات', 'Credentials')), ('contact', ('تواصل', 'Contact'))]
+NAV = [('letter', ('رسالة', 'Letter')), ('services', ('ما أقدّمه', 'What I do')), ('cases', ('أعمال مختارة', 'Selected work')),
+       ('windows', ('المسيرة', 'Career')), ('newsletter', ('نافذة الرؤية', 'The Vision Window')), ('plaques', ('الشهادات', 'Credentials')), ('contact', ('تواصل', 'Contact'))]
+
+SERVICES = [  # (title), (what), (where it comes from)
+    (('إدارة المشاريع والمحافظ', 'Project & portfolio management'),
+     ('مواثيق المشاريع وخططها، وكراسات الطلب، وسجلات القضايا والمخاطر، وتقارير أسبوعية تصل إلى الإدارة العليا واضحةً ومختصرة.', 'Project charters and plans, requests for proposals, issue and risk registers, and weekly reports that reach top management clear and short.'),
+     ('مكتب إدارة المشاريع المؤسسي في مركز التأمين الصحي الوطني.', 'The enterprise PMO at the Center for National Health Insurance.')),
+    (('تخطيط مشاريع البنية التحتية', 'Infrastructure project planning'),
+     ('قراءة المشروع بعين مهندس مدني، من الموقع ومواصفات الطرق إلى تنسيق المشاريع على مستوى المدينة.', 'Reading a project with a civil engineer’s eye, from the site and road specifications to coordination across a whole city.'),
+     ('قطاع التخطيط بمركز مشاريع البنية التحتية بمنطقة الرياض.', 'The Planning Sector of the Riyadh Infrastructure Projects Center.')),
+    (('تشغيل الأنظمة الجديدة ومتابعتها', 'Rolling out new operations'),
+     ('إطلاق منظومة تشغيل على نطاق واسع، وكتابة إجراءات العمل، ومتابعة يومية مع الميدان حتى تستقر.', 'Launching an operating system at scale, writing the work procedures, and following up daily with the field until it settles.'),
+     ('كل محطات تعبئة المياه في المملكة، مع شركة المياه الوطنية.', 'Every water filling station in the Kingdom, with the National Water Company.')),
+    (('التكاليف والجدولة ومؤشرات الأداء', 'Cost, scheduling & performance'),
+     ('ضبط التكلفة، وجدولة العمليات، وقياس الأداء بمؤشرات يفهمها الجميع.', 'Cost control, operations scheduling, and performance measured with indicators everyone understands.'),
+     ('فني تكاليف معتمد، وممارس معتمد لمؤشرات الأداء من المركز الوطني لقياس أداء الأجهزة العامة.', 'Certified Cost Technician, and KPIs Certified Practitioner from the National Center for Performance Measurement.')),
+]
+
+CASES = [  # (figure), (figure label), (years), (title), (task), (what I did), (where it stands)
+    (('كل المحطات', 'Every station'), ('في المملكة', 'across the Kingdom'), ('2020 – 2022', '2020 – 2022'),
+     ('منظومة تشغيل لمحطات تعبئة المياه', 'One operating system for the water filling stations'),
+     ('تشغيل منظومة جديدة في كل محطات تعبئة المياه في المملكة.', 'Run a new operating system in every water filling station in the Kingdom.'),
+     ('أدرت دورًا رئيسيًا في التشغيل، وكتبت إجراءات العمل، وتابعت ما بعد التطبيق مع مشرفي المحطات يوميًا.', 'Held a major role in the rollout, wrote the work procedures, and followed up after go-live with station supervisors every day.'),
+     ('منظومة تعمل في كل المحطات، وتُراقَب كلها من المقر.', 'A system running in every station, all of them monitored from headquarters.')),
+    (('كل أسبوع', 'Every week'), ('تقرير للإدارة العليا', 'a report to top management'), ('2023 – 2025', '2023 – 2025'),
+     ('مكتب إدارة المشاريع في مركز التأمين الصحي الوطني', 'The PMO at the Center for National Health Insurance'),
+     ('رؤية واحدة لكل مشاريع المركز أمام الإدارة العليا.', 'One clear view of every project for top management.'),
+     ('أعددت كراسات الطلب مع مديري المشاريع، والمواثيق والخطط، وبطاقات المشاريع وسجلات القضايا والمخاطر، وحسّنت نظام إدارة المشاريع.', 'Prepared RFPs with business project managers, charters and plans, project cards and issue and risk registers, and improved the EPM system.'),
+     ('تقارير حالة أسبوعية، ووثائق محفظة راجعتُ جودة بياناتها.', 'Weekly status reports, and portfolio documents reviewed for data quality.')),
+    (('3', '3'), ('أحياء غرب الرياض', 'neighbourhoods west of Riyadh'), ('2018', '2018'),
+     ('رصف الطرق مع أمانة منطقة الرياض', 'Paving works with Riyadh Municipality'),
+     ('أول تجربة في الموقع بعد مقاعد الدراسة.', 'My first time on site after the lecture hall.'),
+     ('أشرفت في الموقع مع الاستشاري على أعمال الرصف.', 'Supervised the paving works on site with the consultant.'),
+     ('أعمال رصف في ثلاثة أحياء غرب الرياض.', 'Paving works in three neighbourhoods west of Riyadh.')),
+]
+
+BELIEFS = [
+    (('الثقة قبل الجدوى.', 'Trust before feasibility.'), ('الجدوى الفنية والمالية لم تعد كافية لتبنّي منتج؛ صدق العاملين عليه وجدارتهم بالثقة هما الركيزة الأهم.', 'Technical and financial feasibility are no longer enough to adopt a product; the honesty and competence of the people behind it matter most.')),
+    (('التكريم يصنع الإتقان.', 'Recognition builds mastery.'), ('مساحات التكريم تنعش الحافز الداخلي، وتشجع على الإتقان، وتصنع أثرًا يدوم.', 'Recognition renews the inner drive, encourages mastery and leaves an impact that lasts.')),
+    (('مهندس يقرأ في كل شيء.', 'An engineer who reads widely.'), ('في عدد واحد من نشرتي تجد الهندسة القيمية بجوار اسم الجمع في العربية، لأن الفهم لا يعرف الحدود بين التخصصات.', 'One edition of my newsletter puts value engineering next to Arabic collective nouns, because understanding does not stop at the edge of a discipline.')),
+]
 
 ROLES = [
     (('2025 – الآن', '2025 – now'), ('قطاع التخطيط', 'Planning Sector'), ('مركز مشاريع البنية التحتية بمنطقة الرياض', 'Riyadh Infrastructure Projects Center'),
@@ -45,24 +84,24 @@ EDITIONS = [
     ('الاتفاقيات.. النسبية اللغوية.. والتفكير', 'Agreements, linguistic relativity and thinking'),
 ]
 
-PLAQUES = [
-    ('PMP', ('محترف إدارة المشاريع', 'Project Management Professional')),
-    ('PRINCE2', ('محترف PRINCE2', 'PRINCE2 Professional')),
-    ('PSM', ('سكرم ماستر محترف', 'Professional Scrum Master')),
-    ('CAPM', ('مشارك معتمد في إدارة المشاريع', 'Certified Associate in Project Management')),
-    ('CCT', ('فني تكاليف معتمد', 'Certified Cost Technician')),
-    ('KPIs', ('ممارس معتمد لمؤشرات الأداء · 2026', 'KPIs Certified Practitioner · 2026')),
+PLAQUES = [  # (code), (name)
+    (('بي إم بي', 'PMP'), ('محترف إدارة المشاريع', 'Project Management Professional')),
+    (('برينس 2', 'PRINCE2'), ('محترف برينس 2', 'PRINCE2 Professional')),
+    (('بي إس إم', 'PSM'), ('سكرم ماستر محترف', 'Professional Scrum Master')),
+    (('كابم', 'CAPM'), ('مشارك معتمد في إدارة المشاريع', 'Certified Associate in Project Management')),
+    (('سي سي تي', 'CCT'), ('فني تكاليف معتمد', 'Certified Cost Technician')),
+    (('مؤشرات الأداء', 'KPIs'), ('ممارس معتمد لمؤشرات الأداء · 2026', 'KPIs Certified Practitioner · 2026')),
 ]
 
 def faq():
     return [
         (T('من هو سعود بن داود؟', 'Who is Saud Bin Dawood?'),
-         T('مهندس مدني من جامعة الملك سعود ومدير مشاريع معتمد (PMP وPRINCE2 وPSM وCAPM وCCT)، يعمل في قطاع التخطيط بمركز مشاريع البنية التحتية بمنطقة الرياض، ويكتب نشرة «نافذة الرؤية» الشهرية على لينكدإن.',
-           'A civil engineer from King Saud University and certified project manager (PMP, PRINCE2, PSM, CAPM, CCT) in the Planning Sector of the Riyadh Infrastructure Projects Center. He writes the monthly LinkedIn newsletter «نافذة الرؤية».')),
-        (T('ما هي نشرة «نافذة الرؤية»؟', 'What is «نافذة الرؤية»?'),
+         T('مهندس مدني من جامعة الملك سعود ومدير مشاريع يحمل ست شهادات مهنية، يعمل في قطاع التخطيط بمركز مشاريع البنية التحتية بمنطقة الرياض، ويكتب نشرة «نافذة الرؤية» الشهرية على لينكدإن.',
+           'A civil engineer from King Saud University and certified project manager (PMP, PRINCE2, PSM, CAPM, CCT) in the Planning Sector of the Riyadh Infrastructure Projects Center. He writes the monthly LinkedIn newsletter The Vision Window.')),
+        (T('ما هي نشرة «نافذة الرؤية»؟', 'What is The Vision Window?'),
          T('نشرة شهرية على لينكدإن تسلط الضوء على ما تحقق من نجاحات وطنية، ولها أكثر من 1,800 مشترك.', 'A monthly LinkedIn newsletter on Saudi national achievements, with more than 1,800 subscribers.')),
         (T('كيف أتواصل معه؟', 'How can I reach him?'),
-         T('برسالة على لينكدإن.', 'Through a message on LinkedIn.')),
+         T('من قسم التواصل في آخر هذه الصفحة.', 'Through the contact section at the end of this page.')),
     ]
 
 def window_svg(cls=''):
@@ -72,9 +111,9 @@ def page():
     pre = '' if LANG == 'ar' else '../'
     other = 'en' if LANG == 'ar' else 'ar'
     name = T('سعود بن داود', 'Saud Bin Dawood')
-    title = T('سعود بن داود · مهندس مدني ومدير مشاريع · كاتب نشرة نافذة الرؤية', 'Saud Bin Dawood · Civil Engineer & Project Manager · Writer of «نافذة الرؤية»')
-    desc = T('سعود بن داود، مهندس مدني ومدير مشاريع معتمد (PMP وPRINCE2 وPSM)، يعمل في قطاع التخطيط بمركز مشاريع البنية التحتية بمنطقة الرياض، ويكتب نشرة «نافذة الرؤية» الشهرية.',
-             'Saud Bin Dawood, civil engineer and certified project manager (PMP, PRINCE2, PSM) in the Planning Sector of the Riyadh Infrastructure Projects Center, and writer of the monthly newsletter «نافذة الرؤية».')
+    title = T('سعود بن داود · مهندس مدني ومدير مشاريع · كاتب نشرة نافذة الرؤية', 'Saud Bin Dawood · Civil Engineer & Project Manager · Writer of The Vision Window')
+    desc = T('سعود بن داود، مهندس مدني ومدير مشاريع معتمد، يعمل في قطاع التخطيط بمركز مشاريع البنية التحتية بمنطقة الرياض، ويكتب نشرة «نافذة الرؤية» الشهرية.',
+             'Saud Bin Dawood, civil engineer and certified project manager (PMP, PRINCE2, PSM) in the Planning Sector of the Riyadh Infrastructure Projects Center, and writer of the monthly newsletter The Vision Window.')
     url = BASE + ('' if LANG == 'ar' else 'en/')
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'Person', '@id': BASE + '#person', 'name': 'Saud Bin Dawood',
@@ -86,7 +125,7 @@ def page():
          'alumniOf': {'@type': 'CollegeOrUniversity', 'name': 'King Saud University'},
          'hasOccupation': [{'@type': 'Occupation', 'name': n} for n in ['Civil Engineer', 'Project Manager', 'Infrastructure Planner', 'PMO Manager', 'مهندس مدني', 'مدير مشاريع', 'مخطط بنية تحتية']],
          'knowsAbout': ['Project management', 'PMO', 'Infrastructure planning', 'Civil engineering', 'Scrum', 'PRINCE2', 'Cost control', 'KPIs', 'Value engineering', 'Saudi Vision 2030', 'إدارة المشاريع', 'البنية التحتية', 'الهندسة المدنية'],
-         'hasCredential': [{'@type': 'EducationalOccupationalCredential', 'name': p[0]} for p in PLAQUES],
+         'hasCredential': [{'@type': 'EducationalOccupationalCredential', 'name': p[0][1]} for p in PLAQUES],
          'knowsLanguage': ['ar', 'en'], 'sameAs': [LINKEDIN]},
         {'@type': 'WebSite', 'url': BASE, 'name': 'Saud Bin Dawood', 'inLanguage': ['ar', 'en']},
         {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq()]}]}
@@ -94,8 +133,16 @@ def page():
     nav = ''.join(f'<a href="#{i}">{esc(T(*t))}</a>' for i, t in NAV)
     shut_nav = ''.join(f'<li style="--i:{k}"><a href="#{i}">{esc(T(*t))}</a></li>' for k, (i, t) in enumerate(NAV))
     windows = ''.join(f'''<li class="win" data-reveal style="--d:{k*140}ms"><div class="win-frame"><div class="win-in"><p class="w-yr">{esc(T(*r[0]))}</p><h3>{esc(T(*r[1]))}</h3><p class="w-org">{esc(T(*r[2]))}</p><p class="w-note">{esc(T(*r[3]))}</p></div><span class="sh sh-a" aria-hidden="true"></span><span class="sh sh-b" aria-hidden="true"></span></div><div class="vents" aria-hidden="true"></div></li>''' for k, r in enumerate(ROLES))
-    eds = ''.join(f'<li class="ed" data-reveal style="--d:{(k%5)*70}ms"><a href="{NEWSLETTER}" target="_blank" rel="noopener">{window_svg()}<span class="ed-t" lang="ar" dir="rtl">{esc(e[0])}</span>{"" if LANG=="ar" else f"<span class=ed-en>{esc(e[1])}</span>"}</a></li>' for k, e in enumerate(EDITIONS))
-    plaques = ''.join(f'<li class="plq" data-reveal style="--d:{k*70}ms"><span class="plq-code" dir="ltr">{p[0]}</span><span class="plq-name">{esc(T(*p[1]))}</span></li>' for k, p in enumerate(PLAQUES))
+    eds = ''.join(f'<li class="ed" data-reveal style="--d:{(k%5)*70}ms"><div class="ed-in">{window_svg()}<span class="ed-t">{esc(T(*e))}</span></div></li>' for k, e in enumerate(EDITIONS))
+    plaques = ''.join(f'<li class="plq" data-reveal style="--d:{k*70}ms"><span class="plq-code">{esc(T(*p[0]))}</span><span class="plq-name">{esc(T(*p[1]))}</span></li>' for k, p in enumerate(PLAQUES))
+    services = ''.join(f'<li class="svc" data-reveal style="--d:{k*90}ms"><span class="svc-arch" aria-hidden="true">{window_svg()}</span><h3>{esc(T(*t))}</h3><p>{esc(T(*w))}</p><p class="svc-src">{icon("pin","ico",18)}<span>{esc(T(*src))}</span></p></li>' for k, (t, w, src) in enumerate(SERVICES))
+    cases = ''.join(f'''<article class="note" data-reveal style="--d:{k*90}ms"><span class="pin" aria-hidden="true"></span>
+      <div class="note-fig"><p class="nf-big">{esc(T(*fig))}</p><p class="nf-l">{esc(T(*fl))}</p><p class="nf-y">{esc(T(*yy))}</p></div>
+      <div class="note-body"><h3>{esc(T(*h))}</h3><dl>
+        <div><dt>{T('المهمة', 'The task')}</dt><dd>{esc(T(*tk))}</dd></div>
+        <div><dt>{T('ما قمت به', 'What I did')}</dt><dd>{esc(T(*dd))}</dd></div>
+        <div><dt>{T('أين وصلت', 'Where it stands')}</dt><dd>{esc(T(*rs))}</dd></div></dl></div></article>''' for k, (fig, fl, yy, h, tk, dd, rs) in enumerate(CASES))
+    beliefs = ''.join(f'<li class="blf" data-reveal style="--d:{k*90}ms"><strong>{esc(T(*h))}</strong><p>{esc(T(*p))}</p></li>' for k, (h, p) in enumerate(BELIEFS))
     faqs = ''.join(f'<details class="faq"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq())
 
     return f'''<!doctype html>
@@ -124,14 +171,14 @@ def page():
     <a class="mast-name" href="#top">{esc(name)}</a>
     <p class="dateline">{T('الرياض · مهندس مدني · مدير مشاريع · كاتب', 'Riyadh · Civil engineer · Project manager · Writer')}</p>
     <nav class="mast-nav" aria-label="{T('أقسام الصفحة', 'Page sections')}">{nav}</nav>
-    <a class="lang" href="{'en/' if LANG=='ar' else '../'}" data-lang-switch="{other}" lang="{other}" hreflang="{other}">{'English' if LANG=='ar' else 'العربية'}</a>
+    <a class="lang" href="{'en/' if LANG=='ar' else '../'}" data-lang-switch="{other}" lang="{other}" hreflang="{other}">{icon('globe','ico',18)} {T('الإنجليزية', 'Arabic')}</a>
     <button class="lattice" type="button" aria-expanded="false" aria-controls="shutters" aria-label="{T('القائمة', 'Menu')}"><span class="lt" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button>
   </div>
 </header>
 <div class="shutters" id="shutters" role="dialog" aria-modal="true" aria-label="{T('القائمة', 'Menu')}" hidden>
   <span class="leaf la" aria-hidden="true"></span><span class="leaf lb" aria-hidden="true"></span>
   <div class="sh-menu"><ol>{shut_nav}</ol>
-    <div class="sh-foot"><a class="lang2" href="{'en/' if LANG=='ar' else '../'}" data-lang-switch="{other}">{'English' if LANG=='ar' else 'العربية'}</a><a href="{LINKEDIN}" target="_blank" rel="noopener">{icon('linkedin','ico',20)} {T('لينكدإن', 'LinkedIn')}</a></div>
+    <div class="sh-foot"><a class="lang2" href="{'en/' if LANG=='ar' else '../'}" data-lang-switch="{other}">{icon('globe','ico',18)} {T('الإنجليزية', 'Arabic')}</a><a href="#contact">{icon('mail','ico',20)} {T('تواصل', 'Contact')}</a></div>
     <button class="sh-close" type="button" aria-label="{T('إغلاق القائمة', 'Close menu')}">{icon('close','ico',24)}</button>
   </div>
 </div>
@@ -144,7 +191,7 @@ def page():
       <h1 data-in style="--d:240ms">{esc(name)}</h1>
       <p class="sub" data-in style="--d:380ms">{T('أنا مهندس مدني أخطط لمشاريع البنية التحتية في الرياض، وأكتب كل شهر نافذةً على ما تحقق.', 'A civil engineer planning infrastructure projects in Riyadh. Every month I open a window on what the country has achieved.')}</p>
       <div class="cta" data-in style="--d:500ms">
-        <a class="btn teal" href="{NEWSLETTER}" target="_blank" rel="noopener">{icon('bell','ico',20)} {T('اقرأ «نافذة الرؤية»', 'Read «نافذة الرؤية»')}</a>
+        <a class="btn teal" href="#services">{icon('layers','ico',20)} {T('ما أقدّمه', 'What I do')}</a>
         <a class="btn wood" href="#contact">{T('اكتب لي', 'Write to me')}</a>
       </div>
     </div>
@@ -165,9 +212,23 @@ def page():
       <p class="l-open">{T('القارئ الكريم،', 'Dear reader,')}</p>
       <p>{T('أنا سعود، مهندس مدني من جامعة الملك سعود. بدأت متدربًا في مواقع رصف الطرق غرب الرياض، ثم تنقّلت بين المياه والغاز والصحة، وأعمل اليوم في قطاع التخطيط بمركز مشاريع البنية التحتية بمنطقة الرياض.',
             'I am Saud, a civil engineer from King Saud University. I started as an intern on paving sites west of Riyadh, then moved through water, gas and health, and today I work in the Planning Sector of the Riyadh Infrastructure Projects Center.')}</p>
-      <p>{T('أحمل شهادات PMP وPRINCE2 وPSM وCAPM وCCT، وأكتب نشرة شهرية اسمها «نافذة الرؤية».', 'I hold the PMP, PRINCE2, PSM, CAPM and CCT certifications, and I write a monthly newsletter called «نافذة الرؤية».')}</p>
-      <blockquote class="q"><p>{T('«لم يعد جدواها الفني والمالي كافيًا لتبنيها.. بل صدق العاملين عليها وجدارتهم لأخذ الثقة هي الركيزة الأساسية الأهم.»', '“Technical and financial feasibility are no longer enough to adopt a product.. the honesty of the people behind it, and their worthiness of trust, is the most important pillar.”')}</p><cite>{T('من منشور له على لينكدإن', 'From one of his LinkedIn posts')}</cite></blockquote>
+      <p>{T('أحمل ست شهادات مهنية في إدارة المشاريع والتكاليف ومؤشرات الأداء، وأكتب نشرة شهرية اسمها «نافذة الرؤية».', 'I hold the PMP, PRINCE2, PSM, CAPM and CCT certifications, and I write a monthly newsletter called The Vision Window.')}</p>
+      <blockquote class="q"><p>{T('«لم يعد جدواها الفني والمالي كافيًا لتبنيها.. بل صدق العاملين عليها وجدارتهم لأخذ الثقة هي الركيزة الأساسية الأهم.»', '“Technical and financial feasibility are no longer enough to adopt a product.. the honesty of the people behind it, and their worthiness of trust, is the most important pillar.”')}</p><cite>{T('من أحد منشوراتي', 'From one of my posts')}</cite></blockquote>
     </article>
+  </div>
+</section>
+
+<section class="sec services" id="services">
+  <div class="wrap">
+    <div class="sec-head" data-reveal><h2>{T('أربعة أبواب أطرقها كل يوم', 'Four doors I knock on every day')}</h2><p>{T('ما أقدّمه للمشروع، ومن أين تعلّمته.', 'What I bring to a project, and where I learned it.')}</p></div>
+    <ul class="svcs">{services}</ul>
+  </div>
+</section>
+
+<section class="sec cases" id="cases">
+  <div class="wrap">
+    <div class="sec-head" data-reveal><h2>{T('ثلاث أوراق من دفتر العمل', 'Three pages from my work notebook')}</h2><p>{T('ما طُلب، وما قمت به، وأين وصل.', 'What was asked, what I did, and where it stands.')}</p></div>
+    <div class="notes">{cases}</div>
   </div>
 </section>
 
@@ -182,12 +243,13 @@ def page():
   <div class="wrap">
     <div class="nl-head" data-reveal>
       <button class="bell" type="button" aria-label="{T('اسمع الجرس', 'Ring the bell')}">{icon('bell','ico',34)}</button>
-      <div><h2 class="nl-title">{T('نافذة الرؤية', '«نافذة الرؤية»')}</h2>
+      <div><h2 class="nl-title">{T('نافذة الرؤية', 'The Vision Window')}</h2>
       <p>{T('نافذة يدق جرسها مرةً في كل شهر، تسلط الضوء على ما تحقق من نجاحات وطنية.', 'A window whose bell rings once a month, shedding light on the nation’s achievements.')} <span class="subs"><span class="num" data-count="1816" data-loc="en-US" style="--w:5ch">1,816</span> {T('مشتركًا', 'subscribers')}</span></p></div>
-      <a class="btn teal" href="{NEWSLETTER}" target="_blank" rel="noopener">{T('اشترك في النشرة', 'Subscribe')}</a>
     </div>
     <ul class="eds">{eds}</ul>
     <p class="more" data-reveal>{T('ولي مقالات منشورة في صحيفة مكة.', 'I have also published articles in Makkah newspaper.')}</p>
+    <h3 class="blf-h" data-reveal>{T('ثلاث قناعات أكتب منها', 'Three convictions I write from')}</h3>
+    <ol class="blfs">{beliefs}</ol>
   </div>
 </section>
 
@@ -200,7 +262,7 @@ def page():
     <div class="side">
       <article class="card" data-reveal>{icon('cap','ico big',28)}<h3>{T('بكالوريوس الهندسة المدنية', 'BSc, Civil Engineering')}</h3><p>{T('جامعة الملك سعود · 2019', 'King Saud University · 2019')}</p></article>
       <article class="card" data-reveal style="--d:100ms">{icon('award','ico big',28)}<h3>{T('مبادئ القيادة', 'Leadership Principles')}</h3><p>{T('كلية هارفارد للأعمال (أونلاين) · 2026', 'Harvard Business School Online · 2026')}</p></article>
-      <article class="card" data-reveal style="--d:200ms">{icon('mic','ico big',28)}<h3>{T('متحدث في ITTEC KSA 2026', 'Speaker, ITTEC KSA 2026')}</h3><p>{T('المعرض والمؤتمر الدولي لتقنيات الأنفاق بدون حفر · فيرمونت الرياض · 14–15 أكتوبر 2026', 'International Trenchless Tunnelling Exhibition & Conference · Fairmont Riyadh · 14–15 October 2026')}</p></article>
+      <article class="card" data-reveal style="--d:200ms">{icon('mic','ico big',28)}<h3>{T('متحدث في مؤتمر تقنيات الأنفاق بدون حفر 2026', 'Speaker, ITTEC KSA 2026')}</h3><p>{T('المعرض والمؤتمر الدولي لتقنيات الأنفاق بدون حفر · فيرمونت الرياض · 14–15 أكتوبر 2026', 'International Trenchless Tunnelling Exhibition & Conference · Fairmont Riyadh · 14–15 October 2026')}</p></article>
     </div>
   </div>
 </section>
@@ -214,9 +276,9 @@ def page():
       <p class="l-open">{T('ختامًا..', 'In closing..')}</p>
       <h2 class="c-title">{T('بابي مفتوح للحديث عن المشاريع والتخطيط والكتابة.', 'My door is open to talk about projects, planning and writing.')}</h2>
       <div class="cta">
-        <a class="btn teal" href="{LINKEDIN}" target="_blank" rel="noopener">{icon('linkedin','ico',20)} {T('راسلني على لينكدإن', 'Message me on LinkedIn')}</a>
-        <a class="btn wood" data-cfg="email" href="#" hidden>{icon('mail','ico',20)} <span data-val>Email</span></a>
+        <a class="btn teal" data-cfg="email" href="#" hidden>{icon('mail','ico',20)} <span data-val>{T('البريد', 'Email')}</span></a>
         <a class="btn wood" data-cfg="whatsapp" data-msg="{esc(T('السلام عليكم م. سعود، زرت موقعك وأود التواصل معك.', 'Hello Saud, I visited your website and would like to connect.'))}" href="#" hidden>{icon('whatsapp','ico',20)} {T('واتساب', 'WhatsApp')}</a>
+        <a class="btn teal" href="{LINKEDIN}" target="_blank" rel="noopener">{icon('linkedin','ico',20)} {T('راسلني عبر لينكدإن', 'Message me on LinkedIn')}</a>
       </div>
     </article>
   </div>
@@ -226,8 +288,8 @@ def page():
   <div class="vents dark" aria-hidden="true"></div>
   <div class="wrap foot-in">
     <p class="f-name">{esc(name)}</p>
-    <a class="f-link" href="{LINKEDIN}" target="_blank" rel="noopener">{icon('linkedin','ico',20)} {T('لينكدإن', 'LinkedIn')}</a>
-    <p class="credit">{T('تصميم وتطوير', 'Design & development')} <a href="{MAKER}" target="_blank" rel="noopener">{T('نور الدين طفي', 'Nour Aldeen Tofi')}</a> · <a href="{MAKER}" target="_blank" rel="noopener" lang="{other}">{T('Nour Aldeen Tofi', 'نور الدين طفي')}</a></p>
+    <a class="f-link" href="#contact">{icon('mail','ico',20)} {T('تواصل', 'Contact')}</a>
+    <p class="credit">{T('تصميم وتطوير:', 'Design & development:')} <a href="{MAKER}" target="_blank" rel="noopener">{T('نور الدين طفي', 'Nour Aldeen Tofi')}</a></p>
   </div>
 </footer>
 <script>window.CONFIG={{whatsapp:"",email:"",phone:"",linkedin:"{LINKEDIN}",BASE_URL:"{BASE}",MAKER:"{MAKER}"}};</script>
@@ -276,7 +338,7 @@ def build():
 ''' + '\n'.join(f'- {e[0]} ({e[1]})' for e in EDITIONS) + '''
 
 ## Credentials
-''' + '\n'.join(f'- {p[0]}: {p[1][1]}' for p in PLAQUES) + '''
+''' + '\n'.join(f'- {p[0][1]}: {p[1][1]}' for p in PLAQUES) + '''
 - Leadership Principles, Harvard Business School Online, 2026
 - Speaker, ITTEC KSA 2026 (International Trenchless Tunnelling Exhibition & Conference), Fairmont Riyadh, 14–15 October 2026
 '''
