@@ -102,6 +102,7 @@ def page():
 <html lang="{LANG}" dir="{'rtl' if LANG=='ar' else 'ltr'}">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
